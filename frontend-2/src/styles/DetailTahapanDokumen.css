@@ -1,0 +1,162 @@
+.tahapan-container {
+  background: #f7f9fb;
+  padding: 25px;
+  border-radius: 10px;
+  color: #0a2647;
+  font-family: "Inter", sans-serif;
+}
+
+.judul-section {
+  margin-bottom: 15px;
+  font-weight: 700;
+  color: #0a2647;
+}
+
+.info-section {
+  margin-bottom: 25px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.timeline-wrapper {
+  display: flex;
+  align-items: flex-start;
+  overflow-x: auto;
+  padding: 30px 0;
+  scrollbar-width: thin;
+  gap: 0;
+  position: relative;
+}
+
+.timeline-item {
+  flex: 1 0 200px;
+  text-align: center;
+  position: relative;
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+.timeline-status {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  height: 24px;
+}
+
+.dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  z-index: 2;
+  border: 3px solid #fff;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.2);
+}
+
+.dot.pending {
+  background-color: #ccc;
+}
+
+.dot.success {
+  background-color: #28a745;
+}
+
+.dot.failed {
+  background-color: #dc3545;
+}
+
+.line {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  height: 4px;
+  width: calc(100% + 200px);
+  transform: translateY(-50%);
+  z-index: 1;
+}
+
+.line.success {
+  background-color: #28a745;
+}
+
+.line.failed {
+  background-color: #dc3545;
+}
+
+.line.pending {
+  background-color: #ccc;
+}
+
+.timeline-item:last-child .line {
+  display: none;
+}
+
+.timeline-nama {
+  font-weight: 700;
+  font-size: 13px;
+  margin-top: 10px;
+  color: #0a2647;
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+.timeline-deskripsi {
+  font-size: 12px;
+  color: #333;
+  margin-top: 5px;
+  line-height: 1.4;
+  max-width: 180px;
+  margin-left: auto;
+  margin-right: auto;
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+.timeline-tanggal {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #555;
+  font-weight: 600;
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+.timeline-hari {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #777;
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+.button-section {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 25px;
+}
+
+.btn-kembali {
+  background-color: #0a2647;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-kembali:hover {
+  background-color: #133b70;
+}
+
+@media (max-width: 600px) {
+  .timeline-item {
+    flex: 1 0 150px;
+  }
+
+  .line {
+    width: calc(100% + 150px);
+  }
+}
